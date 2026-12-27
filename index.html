@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="한방 데스크">
+<meta name="theme-color" content="#1A3A30">
+<meta name="description" content="상담·접수, 변증 설문, 처방 사전을 한 화면에서 정리하는 1인 운영용 학습·상담 보조 웹앱">
+<title>한방 데스크</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+<link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+<div id="app">
+  <main id="main" class="view" role="main"></main>
+  <nav id="tabbar" class="tabbar" aria-label="주요 화면"></nav>
+</div>
+
+<div id="backdrop" class="backdrop" data-act="close-sheet" aria-hidden="true"></div>
+<section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1" aria-hidden="true">
+  <div class="sheet-grab" aria-hidden="true"><i></i></div>
+  <div class="sheet-head">
+    <h2 class="sheet-title" id="sheetTitle"></h2>
+    <button class="iconbtn" type="button" data-act="close-sheet" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="sheet-body" id="sheetBody"></div>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;text-align:center">한방 데스크를 쓰려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+<script src="./app.js?v=1" defer></script>
+</body>
+</html>
